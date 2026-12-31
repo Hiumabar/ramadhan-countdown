@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b1a">
+  <meta name="description" content="Hitung mundur menuju Ramadan 1448 H. Perkiraan awal puasa Senin, 8 Februari 2027. Lihat sisa hari, jam, menit, dan detik secara langsung.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- Preview saat link dibagikan (WhatsApp, Facebook, Telegram, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Menuju Ramadan 1448 H">
+  <meta property="og:title" content="🌙 Menuju Ramadan 1448 H">
+  <meta property="og:description" content="Sudah berapa hari lagi? Yuk hitung mundur bersama menuju bulan penuh berkah.">
+  <!-- GANTI DOMAIN-ANDA.com dengan alamat website kamu -->
+  <meta property="og:image" content="https://DOMAIN-ANDA.com/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bulan sabit emas dengan tulisan Menuju Ramadan 1448 Hijriah">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <title>Menuju Ramadan 1448 H</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #071b1a;
+      --panel: rgba(13, 42, 38, .76);
+      --text: #f4f3e9;
+      --muted: #a9bdb3;
+      --gold: #e9c982;
+      --line: rgba(233, 201, 130, .2);
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+      overflow-x: hidden;
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 15% 18%, rgba(43, 110, 87, .23), transparent 32rem),
+        radial-gradient(circle at 85% 82%, rgba(180, 139, 69, .12), transparent 28rem),
+        var(--bg);
+    }
+    .page {
+      width: min(100%, 820px);
+      text-align: center;
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--gold);
+      font-size: .76rem;
+      font-weight: 650;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before, .eyebrow::after {
+      content: "";
+      width: 25px;
+      height: 1px;
+      background: var(--line);
+    }
+    .moon {
+      width: 102px;
+      height: 102px;
+      margin: 28px auto 22px;
+      position: relative;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #f5dda2, #c89d55);
+      box-shadow: 0 0 55px rgba(233, 201, 130, .19);
+    }
+    .moon::after {
+      content: "";
+      position: absolute;
+      width: 87px;
+      height: 87px;
+      top: -8px;
+      left: 25px;
+      border-radius: 50%;
+      background: var(--bg);
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.55rem, 8vw, 5.3rem);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -.045em;
+    }
+    h1 span { color: var(--gold); }
+    .subtitle {
+      margin: 17px auto 0;
+      max-width: 490px;
+      color: var(--muted);
+      font-size: clamp(.95rem, 2.5vw, 1.08rem);
+      line-height: 1.7;
+    }
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 42px auto 0;
+      max-width: 660px;
+    }
+    .unit {
+      padding: 23px 10px 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--panel);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, .12);
+    }
+    .number {
+      display: block;
+      color: var(--text);
+      font-size: clamp(2rem, 6vw, 3.35rem);
+      font-weight: 650;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -.05em;
+    }
+    .label {
+      display: block;
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: .7rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .date {
+      margin: 27px 0 0;
+      color: var(--gold);
+      font-size: .92rem;
+      letter-spacing: .025em;
+    }
+    .note {
+      margin: 9px 0 0;
+      color: #829b90;
+      font-size: .76rem;
+      line-height: 1.6;
+    }
+    footer {
+      margin-top: 58px;
+      color: #b4c4ba;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.02rem;
+      font-style: italic;
+      letter-spacing: .015em;
+    }
+    @media (max-width: 520px) {
+      body { padding: 24px 15px; }
+      .moon { width: 82px; height: 82px; margin-top: 25px; }
+      .moon::after { width: 70px; height: 70px; left: 20px; top: -7px; }
+      .countdown { gap: 8px; margin-top: 34px; }
+      .unit { padding: 18px 4px 16px; border-radius: 13px; }
+      .label { font-size: .58rem; letter-spacing: .08em; }
+      footer { margin-top: 45px; font-size: .94rem; }
+    }
+    @media (max-width: 350px) {
+      .countdown { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 270px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="eyebrow">1448 Hijriah · 2027</div>
+    <div class="moon" aria-hidden="true"></div>
+    <h1>Menuju <span>Ramadan</span></h1>
+    <p class="subtitle">Sebentar lagi, bulan penuh berkah kembali menyapa.</p>
+
+    <section class="countdown" aria-label="Hitung mundur menuju Ramadan">
+      <div class="unit"><span class="number" id="days">—</span><span class="label">Hari</span></div>
+      <div class="unit"><span class="number" id="hours">—</span><span class="label">Jam</span></div>
+      <div class="unit"><span class="number" id="minutes">—</span><span class="label">Menit</span></div>
+      <div class="unit"><span class="number" id="seconds">—</span><span class="label">Detik</span></div>
+    </section>
+
+    <p class="date">Senin, 8 Februari 2027</p>
+    <p class="note">Estimasi awal puasa Ramadan 1448 H · Mengikuti penetapan resmi pemerintah.</p>
+    <footer>Semoga Ramadan kali ini membawa ketenangan, kebaikan, dan keberkahan.</footer>
+  </main>
+
+  <script>
+    // Target awal Ramadan: 8 Februari 2027, pukul 00.00 WIB.
+    const target = new Date("2027-02-08T00:00:00+07:00").getTime();
+    const fields = {
+      days: document.getElementById("days"),
+      hours: document.getElementById("hours"),
+      minutes: document.getElementById("minutes"),
+      seconds: document.getElementById("seconds")
+    };
+    const pad = value => String(value).padStart(2, "0");
+
+    function updateCountdown() {
+      const remaining = target - Date.now();
+
+      if (remaining <= 0) {
+        Object.values(fields).forEach(field => field.textContent = "00");
+        document.querySelector(".subtitle").textContent = "Ramadan 1448 H telah tiba. Selamat menunaikan ibadah puasa.";
+        document.querySelector(".countdown").setAttribute("aria-label", "Ramadan telah tiba");
+        return;
+      }
+
+      const totalSeconds = Math.floor(remaining / 1000);
+      fields.days.textContent = Math.floor(totalSeconds / 86400);
+      fields.hours.textContent = pad(Math.floor((totalSeconds % 86400) / 3600));
+      fields.minutes.textContent = pad(Math.floor((totalSeconds % 3600) / 60));
+      fields.seconds.textContent = pad(totalSeconds % 60);
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
